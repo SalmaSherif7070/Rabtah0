@@ -328,3 +328,5 @@ automatically** if those services aren't available.
 | `SEED_VIEWER_PASSWORD` | `viewer123` | Password for seeded `viewer@local` |
 | `CHAT_MEMORY_TURNS` | `6` | Prior turns fed to the agent as memory |
 | `DATASOURCE_DIR` | `storage/datasources` | Per-datasource SQLite builds + metadata |
+#   R a b t a h 0  
+ 
