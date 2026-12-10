@@ -29,26 +29,34 @@ viewer) has different permissions, and every conversation is saved as a
 ## Architecture
 
 ```
-          ┌─────────────┐     ┌──────────────┐     ┌───────────────────┐
- CSV  ──▶ │  Ingestion  │ ──▶ │ Relationship │ ──▶ │ SQLite (FK-enforced│
- files    │  + schema   │     │  detection   │     │  circular refs OK) │
-          │ inspection  │     │ (evidence)   │     └───────────────────┘
-          └─────────────┘     └──────┬───────┘
-                                     │
-                         ┌───────────▼────────────┐
-                         │   Neo4j schema graph    │  Table/Column nodes,
-                         │ (HAS_COLUMN/FOREIGN_KEY) │  FOREIGN_KEY edges,
-                         └───────────┬────────────┘  connected components
-                                     │
-   User question ──▶  ┌──────────────▼───────────────────────────────────┐
-                      │                 Agent (Groq)                      │
-                      │ 1 analyze + semantic table selection (summaries)  │
-                      │ 2 graph traversal → minimal schema context        │
-                      │ 3 SQL generation                                  │
-                      │ 4 static validation (read-only, 1 stmt, LIMIT)    │
-                      │ 5 execute (read-only conn, timeout, row cap)      │
-                      │ 6 natural-language answer (grounded in results)   │
-                      └───────────────────────────────────────────────────┘
+  CSV files
+     |
+     v
+  [ Ingestion + schema inspection ]
+     |
+     v
+  [ Relationship detection (evidence-based) ]
+     |
+     v
+  [ SQLite (FK-enforced; circular refs OK) ]
+     |
+     v
+  [ Neo4j schema graph ]
+     Table/Column nodes, HAS_COLUMN / FOREIGN_KEY edges, connected components
+     |
+     v
+  User question
+     |
+     v
+  +---------------------------------------------------+
+  |                  Agent (Groq)                     |
+  | 1 analyze + semantic table selection (summaries)  |
+  | 2 graph traversal -> minimal schema context       |
+  | 3 SQL generation                                  |
+  | 4 static validation (read-only, 1 stmt, LIMIT)    |
+  | 5 execute (read-only conn, timeout, row cap)      |
+  | 6 natural-language answer (grounded in results)   |
+  +---------------------------------------------------+
 ```
 
 **Why a graph?** The agent never receives the full schema. It first sees only
@@ -62,27 +70,27 @@ LLM context minimal and preventing joins across unrelated business domains.
 
 ```
 .
-├── docker-compose.yml          # local Neo4j instance
-├── .env / .env.example         # GROQ + Neo4j config (never committed)
-├── data_csv/                   # generated / uploaded CSV tables
-├── storage/                    # SQLite db + metadata cache (rebuildable)
-├── backend/
-│   ├── requirements.txt
-│   └── app/
-│       ├── config.py           # settings from .env
-│       ├── main.py             # FastAPI app (init DB + seed users on startup)
-│       ├── service.py          # per-datasource orchestration + state
-│       ├── data/               # reproducible synthetic data generator
-│       ├── ingestion/          # schema inspection, FK detection, SQLite build
-│       ├── datasources/        # pluggable connectors (csv/sqlite/postgres/mysql/trino/clickhouse)
-│       ├── db/                 # SQLAlchemy app-state DB (users, chats, datasources)
-│       ├── auth/               # JWT security, role deps, seeded users
-│       ├── graph/              # Neo4j client + datasource-scoped schema graph (Cypher)
-│       ├── metadata/           # semantic metadata (deterministic + LLM, cached)
-│       ├── agent/              # LLM providers (factory + tool calling), validator, chart tools/picker, workflow
-│       └── api/                # FastAPI routes (data, auth, datasources, chats)
-│   └── tests/                  # unit + integration tests
-└── frontend/                   # React (Vite) chat UI (auth, theming, chat history)
+|-- docker-compose.yml          # local Neo4j instance
+|-- .env / .env.example         # GROQ + Neo4j config (never committed)
+|-- data_csv/                   # generated / uploaded CSV tables
+|-- storage/                    # SQLite db + metadata cache (rebuildable)
+|-- backend/
+|   |-- requirements.txt
+|   |-- app/
+|   |   |-- config.py           # settings from .env
+|   |   |-- main.py             # FastAPI app (init DB + seed users on startup)
+|   |   |-- service.py          # per-datasource orchestration + state
+|   |   |-- data/               # reproducible synthetic data generator
+|   |   |-- ingestion/          # schema inspection, FK detection, SQLite build
+|   |   |-- datasources/        # pluggable connectors (csv/sqlite/postgres/mysql/trino/clickhouse)
+|   |   |-- db/                 # SQLAlchemy app-state DB (users, chats, datasources)
+|   |   |-- auth/               # JWT security, role deps, seeded users
+|   |   |-- graph/              # Neo4j client + datasource-scoped schema graph (Cypher)
+|   |   |-- metadata/           # semantic metadata (deterministic + LLM, cached)
+|   |   |-- agent/              # LLM providers (factory + tool calling), validator, chart tools/picker, workflow
+|   |   `-- api/                # FastAPI routes (data, auth, datasources, chats)
+|   `-- tests/                  # unit + integration tests
+`-- frontend/                   # React (Vite) chat UI (auth, theming, chat history)
 ```
 
 ---
@@ -92,7 +100,7 @@ LLM context minimal and preventing joins across unrelated business domains.
 - **Docker Desktop** (for Neo4j)
 - **Python 3.11+**
 - **Node.js 18+**
-- A **Groq API key** → https://console.groq.com
+- A **Groq API key** -> https://console.groq.com
 
 ---
 
@@ -164,7 +172,7 @@ npm run dev
 ```
 
 Open http://localhost:5173, **sign in** with a seeded account, then go to
-**Datasources → Load demo data** (or upload your own CSVs / add a database
+**Datasources -> Load demo data** (or upload your own CSVs / add a database
 connection) and start asking questions.
 
 ---
@@ -242,11 +250,11 @@ deterministic shape-based fallback is used instead:
 | Chart | Chosen when |
 |-------|-------------|
 | Bar (horizontal, ranked) | a numeric value compared across categories (incl. many or long labels) |
-| Pie | one value across a few (≤8) categories |
+| Pie | one value across a few (<=8) categories |
 | Donut (radial gradient) | parts of a whole, alternative to pie |
 | Pie of a pie | many small categories grouped into an "Others" slice, broken out into a linked second pie |
 | Solid gauge | a single KPI / value (one row, one number) |
-| Radar | one category compared across ≥3 numeric metrics |
+| Radar | one category compared across >=3 numeric metrics |
 | Line | a value over an ordered / time dimension |
 
 (There is deliberately no vertical *column* chart - a categorical comparison is
@@ -320,7 +328,7 @@ automatically** if those services aren't available.
 | `QUERY_TIMEOUT_SECONDS` | `10` | Execution time limit |
 | `MAX_TRIALS` | `2` | Max tries per agent loop (schema retrieval + SQL repair) |
 | `APP_DB_PATH` | `storage/app.db` | SQLite app-state DB (users, chats, datasources) |
-| `JWT_SECRET` | `change-me-…` | **Set a long random value in production** |
+| `JWT_SECRET` | `change-me-...` | **Set a long random value in production** |
 | `JWT_ALGORITHM` | `HS256` | JWT signing algorithm |
 | `JWT_EXPIRE_MINUTES` | `720` | Access-token lifetime |
 | `SEED_ADMIN_PASSWORD` | `admin123` | Password for seeded `admin@local` |
@@ -328,5 +336,3 @@ automatically** if those services aren't available.
 | `SEED_VIEWER_PASSWORD` | `viewer123` | Password for seeded `viewer@local` |
 | `CHAT_MEMORY_TURNS` | `6` | Prior turns fed to the agent as memory |
 | `DATASOURCE_DIR` | `storage/datasources` | Per-datasource SQLite builds + metadata |
-#   R a b t a h 0  
- 
