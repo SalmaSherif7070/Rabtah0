@@ -1,0 +1,43 @@
+address_id,customer_id,address_line,city,country,postal_code,is_default
+1,1,95 Nebula Ave,Sydney,Australia,46241,1
+2,1,269 Falcon Rd,Alexandria,Germany,48829,0
+3,2,185 Titan Rd,Cairo,UK,45954,1
+4,3,28 Quantum Rd,Sydney,UK,93606,1
+5,4,53 Apollo Lane,London,Australia,72746,1
+6,5,175 Titan St,London,Australia,24953,1
+7,6,206 Horizon St,Madrid,Egypt,29887,1
+8,7,289 Phoenix St,New York,USA,83147,1
+9,8,116 Quantum Blvd,Riyadh,Australia,48974,1
+10,9,220 Phoenix Lane,Madrid,Egypt,89905,1
+11,9,51 Nebula Ave,London,USA,30585,0
+12,10,89 Quantum St,Giza,Egypt,63545,1
+13,11,241 Phoenix St,New York,UAE,47056,1
+14,12,233 Orion Ave,London,Germany,65723,1
+15,12,59 Quantum Ave,Toronto,UK,44816,0
+16,13,37 Apollo Ave,London,UAE,67560,1
+17,14,240 Catalyst Rd,Sydney,Canada,45683,1
+18,15,277 Horizon Blvd,Alexandria,Egypt,66626,1
+19,15,166 Falcon Rd,Cairo,USA,40005,0
+20,16,295 Falcon St,Toronto,UAE,85529,1
+21,16,21 Titan Blvd,Paris,Australia,46458,0
+22,17,300 Vega Blvd,Alexandria,Australia,55607,1
+23,18,171 Atlas St,Giza,France,63955,1
+24,19,254 Phoenix Blvd,Paris,Egypt,69614,1
+25,19,46 Atlas Rd,Berlin,USA,62976,0
+26,20,1 Zephyr Lane,Riyadh,Canada,17104,1
+27,20,97 Quantum Rd,Madrid,Australia,91973,0
+28,21,27 Nebula Rd,Paris,UK,47752,1
+29,22,249 Orion St,Toronto,Germany,30758,1
+30,23,283 Apollo Lane,Dubai,USA,39451,1
+31,24,237 Orion Ave,Riyadh,UAE,76698,1
+32,25,140 Vega Blvd,Riyadh,Germany,69871,1
+33,25,283 Titan Blvd,New York,UK,19150,0
+34,26,213 Atlas Lane,London,Egypt,47072,1
+35,27,153 Falcon Lane,Toronto,Australia,29476,1
+36,27,229 Quantum Blvd,Berlin,France,82340,0
+37,28,194 Horizon Rd,New York,Germany,84946,1
+38,28,197 Nebula Blvd,Cairo,France,71993,0
+39,29,196 Vega Ave,Riyadh,Egypt,26547,1
+40,29,258 Falcon Rd,Alexandria,Australia,23069,0
+41,30,234 Apollo Ave,Dubai,UK,19807,1
+42,30,241 Phoenix Rd,Madrid,Canada,95175,0

@@ -1,0 +1,31 @@
+customer_id,customer_name,email,city,registration_date
+1,Hassan Smith,hassan.smith1@example.com,New York,2024-09-14
+2,James Farouk,james.farouk2@example.com,Giza,2022-08-27
+3,Fatima Brown,fatima.brown3@example.com,New York,2022-08-10
+4,Youssef Rodriguez,youssef.rodriguez4@example.com,Giza,2023-05-25
+5,Karen Brown,karen.brown5@example.com,Giza,2021-09-29
+6,Patricia Said,patricia.said6@example.com,,2021-09-30
+7,Charles Gonzalez,charles.gonzalez7@example.com,Sydney,2021-02-10
+8,John Said,john.said8@example.com,Toronto,2021-05-12
+9,Patricia Martinez,patricia.martinez9@example.com,Madrid,2024-07-07
+10,Patricia Said,patricia.said10@example.com,Berlin,2022-12-27
+11,Susan Lopez,susan.lopez11@example.com,,2023-08-19
+12,David Smith,david.smith12@example.com,Riyadh,2020-08-04
+13,Susan Lopez,susan.lopez13@example.com,Riyadh,2023-12-19
+14,Robert Wilson,robert.wilson14@example.com,Paris,2023-08-25
+15,William Farouk,william.farouk15@example.com,Paris,2024-05-05
+16,Jessica Anderson,jessica.anderson16@example.com,Sydney,2023-04-28
+17,William Hernandez,william.hernandez17@example.com,Alexandria,2021-07-25
+18,Khaled Anderson,khaled.anderson18@example.com,Riyadh,2023-03-13
+19,Karen Gonzalez,karen.gonzalez19@example.com,Riyadh,2024-10-08
+20,David Garcia,david.garcia20@example.com,Berlin,2024-06-21
+21,William Hernandez,william.hernandez21@example.com,Madrid,2023-12-07
+22,Khaled Rodriguez,khaled.rodriguez22@example.com,Paris,2021-01-26
+23,John Davis,john.davis23@example.com,Riyadh,2023-02-11
+24,Hassan Davis,hassan.davis24@example.com,Toronto,2023-12-28
+25,Jessica Anderson,jessica.anderson25@example.com,Alexandria,2021-08-25
+26,Linda Gonzalez,linda.gonzalez26@example.com,London,2023-09-21
+27,Charles Lopez,charles.lopez27@example.com,Paris,2021-12-05
+28,Susan Mahmoud,susan.mahmoud28@example.com,Sydney,2022-07-18
+29,William Martinez,william.martinez29@example.com,Alexandria,2024-01-17
+30,Michael Hernandez,michael.hernandez30@example.com,Paris,2024-04-09

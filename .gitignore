@@ -1,0 +1,20 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment / secrets
+.env
+
+# Runtime storage (rebuildable from CSVs)
+storage/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/vite.config.js.timestamp-*.mjs
+
+# OS
+Thumbs.db
+.DS_Store

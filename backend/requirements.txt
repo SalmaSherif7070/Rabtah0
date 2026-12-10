@@ -1,0 +1,27 @@
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pandas==2.2.3
+neo4j==5.27.0
+python-dotenv==1.0.1
+groq==0.13.0
+pydantic==2.10.3
+python-multipart==0.0.17
+pytest==8.3.4
+httpx==0.28.1
+requests==2.31.0
+
+# Auth + app-state persistence (Phase 1)
+SQLAlchemy==2.0.36
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+python-jose[cryptography]==3.3.0
+
+# Datasource connectors (Phase 2)
+psycopg2-binary==2.9.10
+PyMySQL==1.1.1
+trino==0.330.0
+clickhouse-connect==0.8.11
+
+# Semantic schema retrieval (Phase 3) - local embeddings, offline/on-prem.
+# Heavy (pulls in torch); imported lazily so the app still boots without it.
+sentence-transformers==3.3.1

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="2048" viewBox="0 0 2048 2048" fill="none">
+  <title>Agentic Analyst square icon - Claude-inspired light view</title>
+  <desc>Transparent square canvas with a terracotta app tile and a warm cream connected-node intelligence mark.</desc>
+  <defs>
+    <linearGradient id="tile" x1="300" y1="300" x2="1748" y2="1748" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E38B6D"/>
+      <stop offset="1" stop-color="#C86142"/>
+    </linearGradient>
+    <filter id="glow" x="560" y="560" width="928" height="930" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect x="220" y="220" width="1608" height="1608" rx="300" fill="#D97757" fill-opacity="0.18" filter="url(#glow)"/>
+  <rect x="260" y="260" width="1528" height="1528" rx="280" fill="url(#tile)"/>
+  <path d="M510 260H1510C1663.54 260 1788 384.461 1788 538V850C1290 710 830 460 510 260Z" fill="#F7C4AC" fill-opacity="0.12"/>
+  <path d="M1024 750L726 1132L1024 1266L1322 1132L1024 750Z" stroke="#FFF1E8" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="none" stroke="#FFF1E8" stroke-width="28">
+    <circle cx="1024" cy="750" r="57"/>
+    <circle cx="726" cy="1132" r="57"/>
+    <circle cx="1024" cy="1266" r="57"/>
+    <circle cx="1322" cy="1132" r="57"/>
+  </g>
+  <circle cx="1024" cy="750" r="22" fill="#FFFFFF"/>
+</svg>

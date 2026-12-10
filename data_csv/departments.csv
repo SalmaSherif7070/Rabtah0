@@ -1,0 +1,9 @@
+department_id,department_name,manager_id,budget
+1,Engineering,,790487
+2,Data & Analytics,,236739
+3,Product,22,146225
+4,Human Resources,37,897572
+5,Finance,23,408389
+6,Sales,,376787
+7,Marketing,30,354053
+8,Operations,32,266316

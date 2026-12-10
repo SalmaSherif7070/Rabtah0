@@ -1,0 +1,26 @@
+product_id,product_name,category_id,supplier_id,price,stock_quantity
+1,Monitor Mini,1,6,503.31,249
+2,Yoga Mat Max,5,4,506.77,116
+3,Puzzle Mini,6,2,609.49,51
+4,Jacket Eco,4,1,41.56,150
+5,Biography Mini,3,3,199.14,349
+6,Kettle Lite,2,2,489.55,349
+7,Cushion Lite,2,4,371.61,130
+8,Puzzle Plus,6,5,543.7,226
+9,Journal Eco,3,7,553.8,154
+10,Cushion Plus,2,2,193.58,294
+11,Biography Pro,3,7,223.21,351
+12,Puzzle Plus,6,5,621.71,410
+13,Cookbook Classic,3,5,543.82,337
+14,Building Blocks Max,6,1,250.6,296
+15,Cookbook Max,3,5,264.74,102
+16,Clock Ultra,2,5,665.23,422
+17,Sneakers Ultra,4,2,377.32,386
+18,Mug Mini,2,6,76.79,135
+19,Yoga Mat Plus,5,6,539.9,299
+20,Sneakers Max,4,4,379.82,482
+21,Bottle Classic,5,2,510.15,358
+22,Textbook Max,3,3,41.05,
+23,Headphones Classic,1,3,313.97,486
+24,Board Game Lite,6,7,525.66,315
+25,Sneakers Pro,4,6,177.73,120

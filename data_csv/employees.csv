@@ -1,0 +1,41 @@
+employee_id,employee_name,department_id,job_title,salary,hire_date
+1,Layla Brown,2,Product Manager,,2020-08-10
+2,Thomas Farouk,1,Accountant,54962,2022-09-15
+3,Linda Anderson,5,Marketing Specialist,,2022-09-28
+4,David Rodriguez,3,Senior Software Engineer,15698,2022-04-06
+5,Patricia Lopez,6,Engineering Manager,56823,2024-01-06
+6,Patricia Gonzalez,2,DevOps Engineer,49535,2024-06-22
+7,Michael Williams,1,Product Manager,14229,2019-02-18
+8,Richard Rodriguez,8,DevOps Engineer,33260,2020-05-08
+9,Fatima Rodriguez,2,Product Manager,56784,2019-11-01
+10,Joseph Gonzalez,5,Product Manager,45500,2021-08-21
+11,Ali Johnson,4,QA Engineer,35290,2018-09-29
+12,Michael Said,6,Engineering Manager,51129,2019-08-09
+13,William Jones,4,HR Specialist,57956,2022-10-21
+14,Khaled Said,7,Accountant,18065,2023-07-15
+15,John Johnson,2,UX Designer,53596,2024-09-08
+16,John Gonzalez,7,Accountant,25476,2018-02-17
+17,Fatima Brown,5,UX Designer,28234,2019-10-10
+18,Joseph Smith,5,Senior Software Engineer,42271,2021-05-07
+19,Ali Ibrahim,4,Accountant,44348,2018-01-03
+20,Karen Hernandez,,QA Engineer,63504,2020-09-07
+21,Mary Davis,2,Accountant,13535,2019-05-31
+22,Robert Hassan,3,Product Manager,36730,2024-01-18
+23,Hassan Miller,5,Engineering Manager,33472,2023-10-21
+24,Joseph Brown,4,Accountant,47555,2020-07-31
+25,Charles Davis,,Senior Software Engineer,24003,2018-05-09
+26,Mona Hernandez,2,Product Manager,40812,2024-01-18
+27,Robert Said,8,Product Manager,35677,2019-01-22
+28,Patricia Wilson,6,Software Engineer,56780,2019-02-08
+29,Mary Gonzalez,6,Product Manager,21556,2024-01-06
+30,Joseph Jones,7,Engineering Manager,13940,2024-03-04
+31,Patricia Johnson,1,Product Manager,64620,2019-11-13
+32,Susan Hassan,8,Data Analyst,12842,2022-04-02
+33,James Gonzalez,5,UX Designer,27694,2024-03-26
+34,Fatima Hassan,3,HR Specialist,12832,2024-01-30
+35,Mary Hernandez,,Accountant,64883,2019-10-07
+36,Mary Ibrahim,2,Sales Executive,13453,2020-08-21
+37,Richard Brown,4,UX Designer,,2024-07-18
+38,Charles Ibrahim,6,DevOps Engineer,55936,2020-09-04
+39,William Gonzalez,3,Senior Software Engineer,29720,2018-02-08
+40,Joseph Farouk,,Data Analyst,26380,2021-11-30

@@ -1,0 +1,16 @@
+project_id,project_name,department_id,budget,start_date,end_date
+1,Zephyr Platform,3,486465,2021-11-03,2023-04-24
+2,Quantum Migration,4,126743,2021-04-20,
+3,Phoenix Initiative,1,242075,2022-12-05,2023-12-24
+4,Apollo Platform,3,157340,2023-04-30,2023-11-17
+5,Horizon Initiative,1,483002,2021-06-15,2022-08-28
+6,Titan Initiative,6,97643,2022-12-09,
+7,Apollo Revamp,1,130140,2022-03-17,2022-07-20
+8,Zephyr Platform,7,412942,2022-11-30,2023-06-05
+9,Nebula Migration,3,32995,2021-06-08,2022-11-23
+10,Atlas Rollout,4,432811,2021-07-03,2022-09-13
+11,Vega Platform,4,261331,2022-12-20,2023-04-14
+12,Nebula Migration,4,166068,2021-12-25,
+13,Phoenix Revamp,7,462321,2023-06-05,2023-09-08
+14,Apollo Platform,5,159180,2022-07-04,2023-02-18
+15,Falcon Rollout,6,288132,2021-02-09,2021-06-04
